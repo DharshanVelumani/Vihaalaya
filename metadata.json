@@ -1,0 +1,6 @@
+{
+  "name": "Vihaalaya",
+  "description": "Premium luxury high-performance saree e-commerce boutique featuring handloom silk and custom bridal weaves of Vihaalaya.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
